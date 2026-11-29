@@ -10,8 +10,8 @@ test_cases:
     BORN_ENG_ODO: 28160
   response: 17FE00760662295A006E00
 - expected_values:
-    BORN_ENG_ODO: 46848
-  response: 17FE00760662295A00B700
+    BORN_ENG_ODO: 47104
+  response: 17FE00760662295A00B800
 - expected_values:
     BORN_ENG_ODO: 97552
   response: 17FE00760662295A017D10
