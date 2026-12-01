@@ -6,6 +6,11 @@ test_cases:
     7AE1008621DDA420378
     7AE210458CCCCCCCCCC
 - expected_values:
+    BORN_OBC_T_A: 30
+  response: |-
+    7AE1008621DDA460352
+    7AE210404CCCCCCCCCC
+- expected_values:
     BORN_OBC_T_A: 31.6
   response: |-
     7AE1008621DDA460362
