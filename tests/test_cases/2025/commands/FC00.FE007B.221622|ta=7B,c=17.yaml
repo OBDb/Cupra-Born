@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221622|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_ECU_T: 23
+  response: 17FE007B0462162249
+- expected_values:
+    BORN_HVBAT_ECU_T: 24
+  response: 17FE007B046216224A

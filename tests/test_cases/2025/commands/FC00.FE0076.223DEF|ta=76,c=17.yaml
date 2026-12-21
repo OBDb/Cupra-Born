@@ -1,0 +1,11 @@
+command_id: FC00.FE0076.223DEF|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_SOC_FC00: 54.5
+  response: 17FE007605623DEF154A
+- expected_values:
+    BORN_SOC_FC00: 55
+  response: 17FE007605623DEF157C
+- expected_values:
+    BORN_SOC_FC00: 55.5
+  response: 17FE007605623DEF15AE

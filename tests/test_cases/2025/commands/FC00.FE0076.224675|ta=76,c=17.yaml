@@ -1,0 +1,29 @@
+command_id: FC00.FE0076.224675|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_V_TRAC: 399.5
+  response: 17FE0076056246750F9B
+- expected_values:
+    BORN_HVBAT_V_TRAC: 402.8
+  response: 17FE0076056246750FBC
+- expected_values:
+    BORN_HVBAT_V_TRAC: 404.5
+  response: 17FE0076056246750FCD
+- expected_values:
+    BORN_HVBAT_V_TRAC: 404.8
+  response: 17FE0076056246750FD0
+- expected_values:
+    BORN_HVBAT_V_TRAC: 405
+  response: 17FE0076056246750FD2
+- expected_values:
+    BORN_HVBAT_V_TRAC: 405.3
+  response: 17FE0076056246750FD5
+- expected_values:
+    BORN_HVBAT_V_TRAC: 405.5
+  response: 17FE0076056246750FD7
+- expected_values:
+    BORN_HVBAT_V_TRAC: 406.3
+  response: 17FE0076056246750FDF
+- expected_values:
+    BORN_HVBAT_V_TRAC: 406.8
+  response: 17FE0076056246750FE4

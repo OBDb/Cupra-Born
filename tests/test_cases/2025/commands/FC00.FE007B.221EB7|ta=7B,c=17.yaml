@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221EB7|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_MOD_T_10: 16.125
+  response: 17FE007B05621EB701C1
+- expected_values:
+    BORN_HVBAT_MOD_T_10: 16.25
+  response: 17FE007B05621EB701C2

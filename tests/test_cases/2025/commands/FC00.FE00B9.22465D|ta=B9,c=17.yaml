@@ -1,0 +1,14 @@
+command_id: FC00.FE00B9.22465D|ta=B9,c=17
+test_cases:
+- expected_values:
+    BORN_DC_DC_V: 14.70703
+  response: 17FE00B90562465D1D6A
+- expected_values:
+    BORN_DC_DC_V: 14.72461
+  response: 17FE00B90562465D1D73
+- expected_values:
+    BORN_DC_DC_V: 14.73438
+  response: 17FE00B90562465D1D78
+- expected_values:
+    BORN_DC_DC_V: 14.75781
+  response: 17FE00B90562465D1D84

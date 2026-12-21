@@ -1,0 +1,23 @@
+command_id: FC00.FE007B.22189B|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 400.5
+  response: 17FE007B0562189B0AF1
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 403
+  response: 17FE007B0562189B0AF6
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 404
+  response: 17FE007B0562189B0AF8
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 404.5
+  response: 17FE007B0562189B0AF9
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 405
+  response: 17FE007B0562189B0AFA
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 405.5
+  response: 17FE007B0562189B0AFB
+- expected_values:
+    BORN_HVBAT_AFTER_CONTACTS_V: 406
+  response: 17FE007B0562189B0AFC

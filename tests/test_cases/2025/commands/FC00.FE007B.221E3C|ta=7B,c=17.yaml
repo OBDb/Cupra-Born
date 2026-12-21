@@ -1,0 +1,14 @@
+command_id: FC00.FE007B.221E3C|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_V_CELLS_SUM: 399.04443
+  response: 17FE007B07621E3C0018F0B6
+- expected_values:
+    BORN_HVBAT_V_CELLS_SUM: 403.5437
+  response: 17FE007B07621E3C001938B3
+- expected_values:
+    BORN_HVBAT_V_CELLS_SUM: 405.30371
+  response: 17FE007B07621E3C001954DC
+- expected_values:
+    BORN_HVBAT_V_CELLS_SUM: 405.81543
+  response: 17FE007B07621E3C00195D0C

@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221624|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_PTC_T_2: 18
+  response: 17FE007B0462162444
+- expected_values:
+    BORN_HVBAT_PTC_T_2: 19
+  response: 17FE007B0462162445

@@ -1,0 +1,29 @@
+command_id: FC00.FE007B.221E3B|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_DC_BATTERY_V: 399
+  response: 17FE007B05621E3B063C
+- expected_values:
+    BORN_DC_BATTERY_V: 403.75
+  response: 17FE007B05621E3B064F
+- expected_values:
+    BORN_DC_BATTERY_V: 404
+  response: 17FE007B05621E3B0650
+- expected_values:
+    BORN_DC_BATTERY_V: 404.5
+  response: 17FE007B05621E3B0652
+- expected_values:
+    BORN_DC_BATTERY_V: 404.75
+  response: 17FE007B05621E3B0653
+- expected_values:
+    BORN_DC_BATTERY_V: 405
+  response: 17FE007B05621E3B0654
+- expected_values:
+    BORN_DC_BATTERY_V: 405.25
+  response: 17FE007B05621E3B0655
+- expected_values:
+    BORN_DC_BATTERY_V: 405.5
+  response: 17FE007B05621E3B0656
+- expected_values:
+    BORN_DC_BATTERY_V: 406
+  response: 17FE007B05621E3B0658

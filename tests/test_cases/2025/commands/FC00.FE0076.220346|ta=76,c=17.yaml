@@ -1,0 +1,8 @@
+command_id: FC00.FE0076.220346|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_STEER_ANGLE_V2: 1.1
+  response: 17FE007605620346000B
+- expected_values:
+    BORN_STEER_ANGLE_V2: 125.1
+  response: 17FE00760562034604E3

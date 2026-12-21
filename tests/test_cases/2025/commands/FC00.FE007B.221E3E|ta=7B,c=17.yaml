@@ -1,0 +1,14 @@
+command_id: FC00.FE007B.221E3E|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_I_DC_2: -93
+  response: 17FE007B07621E3E0002259C
+- expected_values:
+    BORN_HVBAT_I_DC_2: -18
+  response: 17FE007B07621E3E000242E8
+- expected_values:
+    BORN_HVBAT_I_DC_2: -2.07
+  response: 17FE007B07621E3E00024921
+- expected_values:
+    BORN_HVBAT_I_DC_2: 14.86
+  response: 17FE007B07621E3E00024FBE

@@ -1,0 +1,26 @@
+command_id: FC00.FE007B.221E7D|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.735
+  response: 17FE007B05621E7D0AAF
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.74
+  response: 17FE007B05621E7D0AB4
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.743
+  response: 17FE007B05621E7D0AB7
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.748
+  response: 17FE007B05621E7D0ABC
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.749
+  response: 17FE007B05621E7D0ABD
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.75
+  response: 17FE007B05621E7D0ABE
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.752
+  response: 17FE007B05621E7D0AC0
+- expected_values:
+    BORN_HVBAT_CELL_V_062: 3.756
+  response: 17FE007B05621E7D0AC4
