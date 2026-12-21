@@ -1,0 +1,23 @@
+command_id: FC00.FE0076.22276D|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 42.96
+  response: 17FE00760562276D10C8
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 45.52
+  response: 17FE00760562276D11C8
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 53.53
+  response: 17FE00760562276D14E9
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 64.4
+  response: 17FE00760562276D1928
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 65.05
+  response: 17FE00760562276D1969
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 65.36
+  response: 17FE00760562276D1988
+- expected_values:
+    BORN_COOLANT_CIRC_PUMP_DUTY: 69.21
+  response: 17FE00760562276D1B09

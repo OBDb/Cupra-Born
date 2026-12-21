@@ -1,0 +1,32 @@
+command_id: FC00.FE007B.22F40D|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_VSS_V2: 0
+  response: 17FE007B0462F40D00
+- expected_values:
+    BORN_VSS_V2: 5
+  response: 17FE007B0462F40D05
+- expected_values:
+    BORN_VSS_V2: 8
+  response: 17FE007B0462F40D08
+- expected_values:
+    BORN_VSS_V2: 10
+  response: 17FE007B0462F40D0A
+- expected_values:
+    BORN_VSS_V2: 11
+  response: 17FE007B0462F40D0B
+- expected_values:
+    BORN_VSS_V2: 13
+  response: 17FE007B0462F40D0D
+- expected_values:
+    BORN_VSS_V2: 15
+  response: 17FE007B0462F40D0F
+- expected_values:
+    BORN_VSS_V2: 22
+  response: 17FE007B0462F40D16
+- expected_values:
+    BORN_VSS_V2: 23
+  response: 17FE007B0462F40D17
+- expected_values:
+    BORN_VSS_V2: 29
+  response: 17FE007B0462F40D1D

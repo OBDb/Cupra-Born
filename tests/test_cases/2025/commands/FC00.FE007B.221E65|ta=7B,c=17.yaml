@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221E65|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_CELL_V_038: 3.702
+  response: 17FE007B05621E650A8E
+- expected_values:
+    BORN_HVBAT_CELL_V_038: 3.764
+  response: 17FE007B05621E650ACC

@@ -1,0 +1,17 @@
+command_id: FC00.FE0076.22295A|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_ENG_ODO: 35759
+  response: 17FE00760662295A008BAF
+- expected_values:
+    BORN_ENG_ODO: 35760
+  response: 17FE00760662295A008BB0
+- expected_values:
+    BORN_ENG_ODO: 35761
+  response: 17FE00760662295A008BB1
+- expected_values:
+    BORN_ENG_ODO: 35762
+  response: 17FE00760662295A008BB2
+- expected_values:
+    BORN_ENG_ODO: 35763
+  response: 17FE00760662295A008BB3

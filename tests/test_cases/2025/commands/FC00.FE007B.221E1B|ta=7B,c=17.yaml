@@ -1,0 +1,17 @@
+command_id: FC00.FE007B.221E1B|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_I_LIM_CHG: 297.2
+  response: 17FE007B05621E1B05CE
+- expected_values:
+    BORN_HVBAT_I_LIM_CHG: 297.4
+  response: 17FE007B05621E1B05CF
+- expected_values:
+    BORN_HVBAT_I_LIM_CHG: 297.6
+  response: 17FE007B05621E1B05D0
+- expected_values:
+    BORN_HVBAT_I_LIM_CHG: 298
+  response: 17FE007B05621E1B05D2
+- expected_values:
+    BORN_HVBAT_I_LIM_CHG: 298.8
+  response: 17FE007B05621E1B05D6

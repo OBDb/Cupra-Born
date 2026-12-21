@@ -1,0 +1,11 @@
+command_id: FC00.FE0076.220360|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_HVAUX_I: 0.47
+  response: 17FE007605620360002F
+- expected_values:
+    BORN_HVAUX_I: 0.59
+  response: 17FE007605620360003B
+- expected_values:
+    BORN_HVAUX_I: 0.72
+  response: 17FE0076056203600048

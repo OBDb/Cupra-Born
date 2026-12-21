@@ -1,0 +1,18 @@
+command_id: FC00.FE007B.221E0E|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_T_MAX_ID: 1
+    BORN_HVBAT_T_MAX_V2: 16.5
+  response: 17FE007B07621E0E04200001
+- expected_values:
+    BORN_HVBAT_T_MAX_ID: 1
+    BORN_HVBAT_T_MAX_V2: 16.625
+  response: 17FE007B07621E0E04280001
+- expected_values:
+    BORN_HVBAT_T_MAX_ID: 5
+    BORN_HVBAT_T_MAX_V2: 16.625
+  response: 17FE007B07621E0E04280005
+- expected_values:
+    BORN_HVBAT_T_MAX_ID: 5
+    BORN_HVBAT_T_MAX_V2: 16.75
+  response: 17FE007B07621E0E04300005

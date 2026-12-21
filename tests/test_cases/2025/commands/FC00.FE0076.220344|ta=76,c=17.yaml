@@ -1,0 +1,32 @@
+command_id: FC00.FE0076.220344|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: 0
+  response: 17FE0076056203440000
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: 6
+  response: 17FE007605620344000C
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: 30.5
+  response: 17FE007605620344003D
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: 45.5
+  response: 17FE007605620344005B
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -67.5
+  response: 17FE007605620344FF79
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -39
+  response: 17FE007605620344FFB2
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -21.5
+  response: 17FE007605620344FFD5
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -9.5
+  response: 17FE007605620344FFED
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -4.5
+  response: 17FE007605620344FFF7
+- expected_values:
+    BORN_MOTOR_TRQ_RATED_FRONT: -3
+  response: 17FE007605620344FFFA

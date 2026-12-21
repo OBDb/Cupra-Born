@@ -1,0 +1,11 @@
+command_id: FC00.FE007B.22F40C|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_ELDRIVE_MOTOR_RPM: 0
+  response: 17FE007B0562F40C0000
+- expected_values:
+    BORN_ELDRIVE_MOTOR_RPM: 890
+  response: 17FE007B0562F40C0DE8
+- expected_values:
+    BORN_ELDRIVE_MOTOR_RPM: 2985
+  response: 17FE007B0562F40C2EA4

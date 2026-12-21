@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221E36|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_V_BEFORE: 399.31223
+  response: 17FE007B05621E3631EA
+- expected_values:
+    BORN_HVBAT_V_BEFORE: 403.65597
+  response: 17FE007B05621E363275

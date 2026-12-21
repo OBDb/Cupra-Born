@@ -1,0 +1,11 @@
+command_id: FC00.FE0076.22035E|ta=76,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_I_ENG: 4.1
+  response: 17FE00760562035E0029
+- expected_values:
+    BORN_HVBAT_I_ENG: -1.6
+  response: 17FE00760562035EFFF0
+- expected_values:
+    BORN_HVBAT_I_ENG: -0.4
+  response: 17FE00760562035EFFFC

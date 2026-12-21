@@ -1,0 +1,18 @@
+command_id: FC00.FE007B.221E0F|ta=7B,c=17
+test_cases:
+- expected_values:
+    BORN_HVBAT_T_MIN: 16.125
+    BORN_HVBAT_T_MIN_ID: 9
+  response: 17FE007B07621E0F04080009
+- expected_values:
+    BORN_HVBAT_T_MIN: 16.125
+    BORN_HVBAT_T_MIN_ID: 10
+  response: 17FE007B07621E0F0408000A
+- expected_values:
+    BORN_HVBAT_T_MIN: 16.25
+    BORN_HVBAT_T_MIN_ID: 9
+  response: 17FE007B07621E0F04100009
+- expected_values:
+    BORN_HVBAT_T_MIN: 16.25
+    BORN_HVBAT_T_MIN_ID: 10
+  response: 17FE007B07621E0F0410000A
